@@ -6,3 +6,6 @@ data/*.sqlite
 *.log
 dist/
 build/
+
+# Private invoice files (bank details, signature, stamp)
+invoice/
